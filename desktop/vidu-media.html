@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>Vidu RTC</title>
+</head>
+<body>
+  <video id="src" autoplay muted playsinline></video>
+  <video id="sink" autoplay muted playsinline></video>
+  <!-- Install the capture policy before the RTC library can cache getUserMedia. -->
+  <script src="./vidu-media.js"></script>
+  <script src="./aliyun-rtc-sdk.js"></script>
+</body>
+</html>
