@@ -1,0 +1,6 @@
+* -text
+*.dll binary
+*.ico binary
+*.png binary
+# This file is verified byte for byte by Manage-Camera.ps1.
+/modules/virtual-camera/THIRD_PARTY_NOTICES.txt -text
